@@ -1,3 +1,38 @@
 <resources>
     <string name="app_name">likhtarovich_v_12</string>
+
+    <!-- Auth -->
+    <string name="hint_username">Имя пользователя</string>
+    <string name="hint_password">Пароль</string>
+    <string name="default_username">Олег</string>
+    <string name="register">Зарегистрироваться</string>
+    <string name="authorize">Авторизоваться</string>
+    <string name="error_empty_fields">Заполните имя и пароль</string>
+
+    <!-- News Feed -->
+    <string name="greeting">Привет, %1$s!</string>
+    <string name="news_1_title">Основной девиз банка — «Для умных и свободных»</string>
+    <string name="news_1_date">22 декабря, в 11:20</string>
+    <string name="news_2_title">Закажите карту прямо сейчас</string>
+    <string name="btn_exit">Выйти</string>
+    <string name="btn_online">Онлайн</string>
+    <string name="btn_snapshot">Снимок</string>
+    <string name="content_desc_avatar">Аватар пользователя</string>
+    <string name="content_desc_settings">Настройки</string>
+    <string name="content_desc_news_image">Изображение новости</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Настройки</string>
+    <string name="setting_show_expiry">Показывать срок действия карты</string>
+    <string name="setting_show_promotions">Показывать активные акции</string>
+    <string name="setting_notify_ready">Сообщать о готовности карты</string>
+    <string name="reset_settings">Сбросить настройки</string>
+    <string name="location_disabled_toast">Отключено отображение моего местоположения</string>
+    <string name="settings_reset_toast">Настройки сброшены</string>
+    <string name="content_desc_back">Назад</string>
+    <string name="content_desc_logout">Выйти из приложения</string>
+
+    <!-- Map -->
+    <string name="map_address">Моховая улица, 9с9</string>
+    <string name="extra_username">extra_username</string>
 </resources>
